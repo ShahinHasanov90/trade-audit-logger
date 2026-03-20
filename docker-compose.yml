@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  logger:
+    build: .
+    container_name: trade-audit-logger
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - LOG_LEVEL=info
+      - DATA_DIR=/app/data
+    volumes:
+      - logger-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  logger-data:
