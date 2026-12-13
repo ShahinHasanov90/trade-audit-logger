@@ -5,7 +5,7 @@
 
 ## Overview
 
-Append-only audit log service for customs trade operations. Tamper-evident logging with hash chaining, event replay, and compliance-ready export. Designed for regulatory audit trails where every scoring decision, inspection result, and clearance action must be permanently recorded.
+Append-only audit log service for trade operations. Tamper-evident logging with hash chaining, event replay, and compliance-ready export. Designed for regulatory audit trails where every scoring decision, inspection result, and clearance action must be permanently recorded.
 
 ## Features
 
@@ -22,7 +22,7 @@ Append-only audit log service for customs trade operations. Tamper-evident loggi
 |---|---|
 | `SCORING_DECISION` | Risk scoring result for a trade entity |
 | `INSPECTION_RESULT` | Outcome of a physical or documentary inspection |
-| `CLEARANCE_ACTION` | Customs clearance granted or denied |
+| `CLEARANCE_ACTION` | Import clearance granted or denied |
 | `DECLARATION_FILED` | Trade declaration submitted |
 | `AMENDMENT` | Declaration or record amendment |
 | `PENALTY_ISSUED` | Penalty or fine issued |
